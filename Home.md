@@ -18,5 +18,5 @@ Create a responsive and functionally copy of awwwards.com website.
   * jQuery (if needed)
 
 # **Developers**
-Shirlaine - https://github.com/shirlaine
+Shirlaine - https://github.com/shirlaine s
 Westine Lao - https://github.com/WestineLao
