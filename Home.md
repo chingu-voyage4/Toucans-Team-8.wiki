@@ -7,3 +7,12 @@ Create a responsive and functionally copy of awwwards.com website.
 * We will copy the layout and function of the site using our own assets and resources.
 * If there's some function we can't develop, we will omit that function or replace with other feature.
 * To showcase limited number of voyage past projects.
+
+**# Our Stack**
+* HTML5
+* CSS3
+* * Flexbox
+* * Grid
+* JavaScript
+* * Vanilla js
+* * jQuery (if needed)
