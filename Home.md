@@ -19,3 +19,4 @@ Create a responsive and functionally copy of awwwards.com website.
 
 # **Developers**
 Shirlaine - https://github.com/shirlaine
+Westine Lao - https://github.com/WestineLao
