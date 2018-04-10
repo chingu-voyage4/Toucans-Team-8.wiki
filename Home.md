@@ -14,5 +14,5 @@ Create a responsive and functionally copy of awwwards.com website.
   * Flexbox
   * Grid
 * JavaScript
-* * Vanilla js
-* * jQuery (if needed)
+  * Vanilla js
+  * jQuery (if needed)
