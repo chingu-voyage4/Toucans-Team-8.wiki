@@ -8,7 +8,7 @@ Create a responsive and functionally copy of awwwards.com website.
 * If there's some function we can't develop, we will omit that function or replace with other feature.
 * To showcase limited number of voyage past projects.
 
-**# Our Stack**
+# **Our Stack**
 * HTML5
 * CSS3
   * Flexbox
